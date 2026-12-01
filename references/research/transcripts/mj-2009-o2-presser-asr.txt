@@ -1,0 +1,23 @@
+[Michael Jackson / O2 Arena 发布会 · 2009-03-05 伦敦]
+源：Dailymotion x8wizp (903s) "Michael Jackson Press Conference London 02 - 05-03-2009"
+取法：yt-dlp -f bestaudio -x --audio-format mp3 → ffmpeg 切前 300 秒并 highpass/lowpass/dynaudnorm → audio_transcribe
+性质：现场录像转码音频
+等级：C+（现场掌声与记者喊叫严重，两次转写都只能出零星句子；只可引用被两轮转写一致读出的部分）
+
+=== 全片转写（903s，质量差）===
+. All.。。。. Thank. My final show performance in London it when I say this is it, it really means this is it. I'll be performing the songs my fans want to hear. This is it, I mean, this is really it, this is the final this is the final current call and I'll see you in July. love youThis is it see you in July. . She sweetThe last thing we wanted is to get home. . It's's we. . . . . . ? Michael just come by.。。。. . . . . .。.強意。
+
+=== 前 300 秒切片+滤波重转（质量仍需改进）===
+! .。.。. Thank. Micha my final show performances in London it it when I say this it, it really means this is it. Ill be performing the songs my fans want to hear. This is it, I mean, this is really it, is the final this is the final curtain call and I'll see you in July. love it you in July.
+
+=== 两轮转写一致的核心句（唯一可用的部分）===
+1. 开场：Thank you / Thank（"Thank you all" 的残片）
+2. "my final show performances in London"
+3. "when I say this is it, it really means this is it"
+4. "I'll be performing the songs my fans want to hear"
+5. "this is really it, this is the final curtain call and I'll see you in July"
+6. "I love you"
+
+=== 说明 ===
+"curtain call" 一词两轮一致读出；"I'll be performing the songs my fans want to hear" 两轮一致。
+除这六句外，该录音在本机识别下不可用。要取得完整文字，只能走电视转播稿或当日报纸报道，不能硬凑。

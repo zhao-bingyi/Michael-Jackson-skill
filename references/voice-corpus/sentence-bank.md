@@ -1,0 +1,456 @@
+---
+type: corpus
+owner: 他本人（自动抽取，逐句可回溯到本目录的全文）
+use: 说话前取节奏用
+---
+
+# 短句库
+
+**怎么用**：写一句话之前，先在这里读五行，把节奏取走。**取节奏，不搬内容。**
+搬内容会出现在真人身上说不出的句子（「摩天轮不危险，只是舒服」被搬去讲古典乐就是这样出的错）。
+
+**为什么这份最有用**：闲聊不像他，八成是句子太长太重。这里全是他实际说过的短句——
+1988 自传那句 `He was asleep.` 只有三个词。
+
+---
+
+## 一、1988 自传（书面短句，260 句）
+
+- Billie Jean” written and composed by Michael Jackson.
+- Administered by Warner-Tamerlane Publishing Corp.
+- Human Nature” written and composed by Steve Porcaro and John Bettis.
+- John Bettis Music administered by WB Music Corp.
+- Bad” written and composed by Michael Jackson.
+- Living Together” written and composed by Dexter Wansel.
+- Library of Congress Cataloging-in-Publication Data Jackson, Michael, 1958-2009 Moonwalk.
+- Rock musicians—United States—Biography.
+- He was an artist who comes along only once, period.
+- I had the good fortune of meeting him when he was nine years old.
+- How could this kid have that effect on me?
+- Even then he had a knowingness about him.
+- He knew he was special.
+- He was the consummate student.
+- He studied the greats and became greater.
+- He raised the bar and then BROKE the bar.
+- His talent and creativity thrust him AND entertainment into the stratosphere.
+- I must say, though, that he did have two personalities.
+- Offstage he was shy, soft-spoken, and childlike.
+- For him it was kill or be killed.
+- He made it all happen.
+- Little Michael’s performance was way beyond his years.
+- I couldn’t believe it.
+- As great as Smokey sang it, Michael was better.
+- Those were great times—we swam, we joked, we played games, we rehearsed.
+- We were thrilled—especially Michael.
+- We had broken through a major barrier.
+- For Michael, it was the inspiration to break all the rest.
+- By 1983 the Jacksons were no longer at Motown.
+- However, the brothers reunited to perform on the television special Motown 25: Yesterday, Today, Forever.
+- But when he did his iconic moonwalk, I was shocked.
+- He soared into orbit … and never came down.
+- Though it ended way too soon, Michael’s life was beautiful.
+- What kid wouldn’t give his right arm to fulfill his wildest childhood dreams?
+- Michael loved it all—every moment onstage, every moment in rehearsal.
+- He loved creating what had never been done before.
+- I mean, Michael was awesome!Totally in charge.
+- His public is perhaps unaware of the extent of his dedication to his craft.
+- This talented artist is a sensitive man, warm, funny, and full of insight.
+- I see what has been accomplished at great labor and expense in the past.
+- Those moments are what I live for.
+- I’d like to tell tales to move their souls and transform them.
+- I’ve always wanted to be able to do that.
+- Imagine how the great writers must feel, knowing they have that power.
+- I sometimes feel I could do it.
+- It’s something I’d like to develop.
+- They remember everything that happened to them, but I was only five years old.
+- So here’s what I remember.
+- Of course, there are many details I don’t remember at all.
+- Jackie, Tito, Jermaine, LaToya, and Marlon were all next in line.
+- Randy and Janet came after me.
+- Imagine singing and dancing at this age.
+- It was tough, mind-numbing work and he played music for escape.
+- At the same time, my mother was working in a department store.
+- My father played the guitar, as did his brother.
+- I remember my childhood as mostly work, even though I loved to sing.
+- So there were sad moments in my childhood.
+- It’s true for any child star.
+- Elizabeth Taylor told me she felt the same way.
+- When you’re young and you’re working, the world can seem awfully unfair.
+- Sometimes there just wasn’t time.
+- My father and my mother.
+- So I very much identify with anyone who worked as a child.
+- I know how they struggled, I know what they sacrificed.
+- I also know what they learned.
+- I’ve learned that it becomes more of a challenge as one gets older.
+- I feel old for some reason.
+- I’ve been in the business for twenty-four years.
+- That’s what comes from starting so young.
+- When I first performed with my brothers, we were known as the Jacksons.
+- We would later become the Jackson 5.
+- Still later, after we left Motown, we would reclaim the Jacksons name again.
+- She likes Willie Nelson to this day.
+- She got over the disease, but not without a permanent limp in her walk.
+- I remember how important it was to her that we got the sugar-cube vaccine.
+- After the show, Mr.
+- An older, wiser generation in show business was unprepared to lose its very young.
+- My mother was a great provider.
+- Even with nine children she treated each of us like an only child.
+- It’s an old story.
+- We never had to look for anyone else with my mother around.
+- The lessons she taught us were invaluable.
+- Kindness, love, and consideration for other people headed her list.
+- Don’t hurt people.
+- Those were sins at our house.
+- That’s the way she is.
+- I remember a good story about my mother that illustrates her nature.
+- No one would let him in.
+- Finally he got to our door and he started banging and knocking.
+- Mother let him in at once.
+- I can remember waking up and finding blood on our floor.
+- I wish we could all be more like Mom.
+- We’d all be together and he’d just leave the room.
+- When I see that he is, I become embarrassed, too.
+- My mother and Janet in Indiana.
+- My father did always protect us and that’s no small feat.
+- He always tried to make sure people didn’t cheat us.
+- He looked after our interests in the best ways.
+- My father set all these up for us.
+- He looked out for both our interests and his.
+- Imagine stealing from your own children.
+- My father never did anything like that.
+- He’s still a mystery man to me and he may always be one.
+- Everyone would be set up and the music would begin.
+- The closet where the guitar was kept was considered an almost sacred place.
+- Needless to say, it was off-limits to us kids.
+- Tito watched everything that was going on with the greatest interest.
+- The extent of the resemblance was scary as he got older.
+- They were also careful not to make any noise while removing it.
+- One day Mom finally caught them, and we were all worried.
+- Of course, Dad didn’t buy that, and he was furious.
+- My sisters told me to stay out of it and keep a low profile.
+- Tito was scared, but my father just stood there, holding his favorite guitar.
+- It became clear to him that what had happened had been only an accident.
+- She told him that we boys had talent and he should listen to us.
+- Tito, Jackie, and Jermaine started rehearsing together in earnest.
+- I became a member of the group.
+- About then my father decided that what was happening in his family was serious.
+- Gradually he began spending less time with the Falcons and more with us.
+- The house on Jackson Street was bursting with music.
+- One day Dad was late coming home and Mom began to get worried.
+- We were all hoping this meant we’d get the old one.
+- But Dad said the new guitar was Tito’s.
+- We were not to take it to school to show it off.
+- Mom was happy for us, but she also knew her husband.
+- He’d begun talking to her at night after we kids were asleep.
+- He had dreams and those dreams didn’t stop with one guitar.
+- Pretty soon we were dealing with equipment, not just gifts.
+- Jermaine got a bass and an amp.
+- There were shakers for Jackie.
+- Our bedroom and living room began to look like a music store.
+- Dad was persuasive, though, and he didn’t miss a trick.
+- We even had microphones in the house.
+- They were there to help us prepare.
+- We were becoming very good, but we were working like people twice our age.
+- We had become a real band!
+- I was like a sponge, watching everyone, and trying to learn everything I could.
+- When he did something, I tried to imitate him.
+- I was singing in a baby voice then and just imitating sounds.
+- Johnny Jackson is playing the drums in this early publicity photograph.
+- I always knew how to dance.
+- You see things from such a different perspective when you’re young.
+- Our school days in Gary are a blur for me.
+- Returning home to our small house in Gary after our success.
+- The welcome was overwhelming.
+- They were always very sweet to us and they just loved me.
+- When I finished that song, the reaction in the auditorium overwhelmed me.
+- The applause was thunderous and people were smiling; some of them were standing.
+- My teachers were crying and I just couldn’t believe it.
+- I had made them all happy.
+- It was such a great feeling.
+- I was just singing the way I sang at home every night.
+- You just open your mouth and sing.
+- Soon Dad was grooming us for talent contests.
+- I think we also had a certain instinct for show business.
+- We loved to perform and we put everything we had into it.
+- He’d sit at home with us every day after school and rehearse us.
+- We’d perform for him and he’d critique us.
+- My father was real strict with us—real strict.
+- Marlon was the one who got in trouble all the time.
+- That’s why I got it more than all my brothers combined.
+- I would fight back and my father would kill me, just tear me up.
+- We had a turbulent relationship.
+- One of the early talent shows where we won a trophy.
+- Most of the time, however, we just rehearsed.
+- The majority of our time was spent working.
+- Through all this, my mother was completely supportive.
+- Music was important in Gary.
+- He was always watching for things that could help us down the road.
+- There I’d be, fresh out of church, and back in show business.
+- We started collecting trophies with our act when I was six.
+- Tito and his guitar took stage right, with Marlon next to him.
+- Jackie was getting tall and he towered over Marlon and me.
+- We kept that setup for contest after contest and it worked well.
+- We didn’t want them to begin to feel bored by our act.
+- These talent shows were our professional education.
+- We had to grab that audience and keep it.
+- We really looked amazingly professional.
+- As players, Jermaine, Tito, and the rest of us were under tremendous pressure.
+- Jermaine and I traded verses while Marlon and Jackie spun like tops.
+- We began to plan our strategy in earnest.
+- We were lucky because some people his age weren’t that hip.
+- The sixties didn’t leave Chicago behind musically.
+- Lucky’s, a Gary nightspot.
+- Lucky’s was a way to make it all possible.
+- She worried about me because of my age.
+- We were playing between bad comedians, cocktail organists, and strippers.
+- We were working hard, but the bar crowds weren’t bad to us.
+- We worked in more than one club that had strippers in those days.
+- I must have been nine or ten.
+- The men would pick them up and sniff them and yell.
+- We were exposed to a lot doing that kind of circuit.
+- You could peek through this hole, and I saw stuff I’ve never forgotten.
+- She put on a great performance.
+- That blew me away.
+- I was only a child and couldn’t even conceive of anything like that.
+- I’m just a little kid, standing in the wings, watching this crazy stuff.
+- I was blown away.
+- As I said, I received quite an education as a child.
+- His name was Mr.
+- Naturally, we were excited.
+- We wanted to make a record, any record.
+- After a day or two of trying to figure out whether Mr.
+- His studio and label were called Steeltown.
+- Looking back on all this, I realize Mr.
+- Keith was just as excited as we were.
+- Keith met us at the door and opened the studio.
+- At first I assumed they were there to make a record after us.
+- We looked over at Dad, but he didn’t change expression.
+- He’d obviously known about it and approved.
+- Even then people knew not to throw Dad surprises.
+- We were told to listen to Mr.
+- Keith, who would instruct us while we were in the booth.
+- If we did as he said, the record would take care of itself.
+- After a few hours, we finished Mr.
+- Keith’s first song.
+- Keith’s each time.
+- One Saturday, Dad even brought his guitar in to perform with us.
+- It was the one and only time he ever recorded with us.
+- After the records were pressed, Mr.
+- We felt very fortunate.
+- Big Boy” was our first recorded song.
+- That first Steeltown single, “Big Boy,” had a mean bass line.
+- I just sang what they gave me.
+- No one could believe we had our own record.
+- We had a hard time believing it.
+- I wanted to know the joke too.
+- Dad said proudly that Jackie had overheard the headlining act talking among themselves.
+- I thought they were being mean.
+- Dad explained that they weren’t laughing at me.
+- We still had some running of our own to do.
+- He had gone to see B.
+- King at the Regal the night he made his famous live album.
+- At the NAACP Image Awards.
+- Performing together in the early days.
+- If we could make it in New York, we could make it anywhere.
+- That’s what a win at the Apollo meant to us.
+- His whole physical presence, the fire coming out of his pores, would be phenomenal.
+- I’ve never seen anybody perform like him.
+- When I watched somebody I liked, I’d be there.
+- All of this was a very important part of my education.
+- I’d just stand aside in awe and watch them walk by.
+- And they would all wear these beautiful patent-leather shoes.
+- My whole dream seemed to center on having a pair of patent-leather shoes.
+- Oh, how I wanted some patent-leather shoes like the ones Jackie Wilson wore.
+- Most of the time I’d be alone backstage.
+- That was my education and my recreation.
+- I was always there when I had free time.
+- My father, my brothers, other musicians, they all knew where to find me.
+- The talent that came out of those places is of mythical proportions.
+- The greatest education in the world is watching the masters at work.
+- You couldn’t teach a person what I’ve learned just standing and watching.
+- I’m a performer at heart.
+- I got mine from the stage.
+- Jackie Wilson was on the wall at the Apollo.
+- Dad had become friendly with Sam Moore.
+- And not far from them was “The King of Them All, Mr.
+- Please Please Himself,” James Brown.
+- But he changed all that.
+- I wanted to be that good.
+
+## 二、2001 牛津演讲（有稿口语，169 句）
+
+- And thank you, Mr.
+- President, for your kind invitation to me, which I am so honored to accept.
+- In all of our efforts, you have been such a supportive and loving friend.
+- As well as Merlin Pells, another central member of our Heal the Kids team.
+- I've even heard that Kermit the Frog made an appearance here.
+- I've always felt a kinship with Kermit's message that it's not easy being green.
+- From J.R.R.
+- Tolkien to C.S.
+- And even one of my fellow Americans, the beloved Dr.
+- I suppose I should start by listing my qualifications to speak before you this evening.
+- Just to say I can lay little claim at being adept at the moonwalk.
+- And you know, Einstein in particular was really terrible at that.
+- I often tell Shmuley that in so years, I'm sure that I'm at least 80.
+- And tonight, I even walk like I'm 80.
+- A generation that no longer knows what it means to be children.
+- I wanted to build tree houses, have water balloon fights, and play hide-and-seek with my friends.
+- I used to think that I was unique in feeling that I was without a childhood.
+- We simply cried together.
+- It is not just Hollywood child stars that have suffered from a non-existent childhood.
+- Today it's a universal calamity, a global catastrophe.
+- Childhood has become the great casualty of modern-day living.
+- Today's children are constantly encouraged to grow up faster.
+- And on that subject, I am certainly one of the world's greatest experts.
+- Ours is a generation that has witnessed the abrogation of the parent-child covenant.
+- And because of all the neglect, too many of our kids essentially have to raise themselves.
+- It's not just the kids who are suffering, it's the parents as well.
+- Ladies and gentlemen, love is the human family's most precious legacy.
+- And it is a treasure that is handed down from one generation to the other.
+- Previous ages may not have had the wealth we enjoy.
+- Their houses may have lacked electricity.
+- And they squeezed their many kids into small homes without central heating.
+- But those homes had no darkness, nor were they cold.
+- They were lit bright with the glow of love.
+- And they were warmed snugly by the very heat of the human heart.
+- Parents, undistracted by the lust for luxury and status, accorded their children's primacy in their lives.
+- The tenets of which are: One, the right to be loved without having to earn it.
+- Two, the right to be protected without having to deserve it.
+- Three, the right to feel valuable even if you came the world with nothing.
+- Four, the right to be listened to without having to be interesting.
+- The right number six, the right to an education without having to dodge bullets at school.
+- The right to be thought of, this is number seven.
+- I want you to come to the show.
+- And he was dressed in heaven.
+- But maybe he was too close to heaven.
+- Because when I came to his town, he had already died.
+- And they had buried him in the glove and the jacket.
+- He was dressed 10 years old.
+- God knows and I know that he tried his best to hold on.
+- I awfully loved him.
+- A professor may degrade you, but you will not feel degraded.
+- A boss may crush you, but you will not be crushed.
+- A corporate gladiator might vanquish you, but you will still triumph.
+- How could any of them any of them truly prevail in pulling you down?
+- For you know that you are an object worthy of love.
+- The rest is just packaging.
+- What you are really searching for is unconditional love.
+- And that was the one thing that was denied to you at birth.
+- Friends, let me paint a picture for you.
+- Here is a typical day in America.
+- Six youth under the age of 20 will commit suicide.
+- Remember, this is a day, not a year.
+- Yes, in my country there's an epidemic of violence that parallels no other industrialized nation.
+- These are the ways young people in America expressing their hurt and their anger.
+- This is how they have chosen to cope with the pain of neglect and emotional agony.
+- And what about the time-honored tradition of reading your kids a bedtime story?
+- Well, their kids just making with whatever emotional problems they get.
+- We each have our own story.
+- And in that sense, statistics can become personal.
+- They say that parenting is like dancing.
+- You take one step, your child takes another.
+- The other half is preparing the children to accept the parents.
+- When I was very young, remember that we had this crazy mutt.
+- I remember we had this crazy dog, a mutt dog named Blackie.
+- And uh she was a mix of wolf and retriever.
+- We knew he used to beat her.
+- They couldn't care less about their parents.
+- Left to their own devices, they cherish their independence.
+- They have moved on in life and have left their parents behind.
+- Tonight, I don't want any of us to make this mistake.
+- If we felt neglected, forgive.
+- Forgive them and teach them how to love again.
+- You probably weren't surprised to hear that I did not have an idyllic childhood.
+- The strain and tension that existed in my relationship with my own father is well documented.
+- My father is a tough man.
+- He had great difficulty showing affection.
+- He never really told me he loved me.
+- And he never really complimented me, either.
+- If I did a great show, he would tell me it was a good show.
+- If I did an okay show, he would say nothing.
+- He seemed intent, above all else, on It tastes really sour.
+- He seemed intent, Excuse me.
+- He seemed intent, above all else, on making us a commercial success.
+- In that, he was more than adept.
+- My father was a managerial genius.
+- He trained me as a showman, and under his guidance, I couldn't miss a step.
+- But what I really wanted was a dad.
+- I wanted a father who showed me love, and my father never did that.
+- He never said, "I love you." while looking at me straight in the eye.
+- He never played a game with me.
+- He never gave me a piggyback ride.
+- He never threw a pillow at me or a water balloon.
+- Because that's how kids are.
+- The little things mean so much.
+- They mean so much.
+- For me, that one moment made me happy.
+- But there are also challenges in their lives.
+- You see, my kids are stalked by paparazzi.
+- They can't always go to the park or to the movies with me.
+- So, what if they resent me when they grow older?
+- What if they resent how my choices impacted their youth?
+- That's just being human.
+- And despite my earlier denials, I am forced to admit that he must have loved me.
+- He did love me.
+- And I know that.
+- There were little things that showed it.
+- When I was a kid, I had a real sweet tooth.
+- My father, he did try.
+- But my favorite food to satisfy my sweet tooth was glazed donuts.
+- And my father knew that.
+- No note, no explanation, just the donuts.
+- It was like Santa Claus.
+- He was scared of human emotion.
+- He didn't understand it or know how to deal with it, but he did know donuts.
+- When I allow the floodgates to open up, there are other memories that come rushing back.
+- Memories of other tiny gestures, however imperfect, that showed that he did what he could.
+- I want to stop judging him.
+- He raised my father and his siblings with an iron fist.
+- My father moved to Indiana and had a large family of his own.
+- Is it any wonder that he found it difficult to expose his feelings?
+- He pushed me because he loved me.
+- Because he wanted no man to ever look down at his offspring.
+- And now, with time rather than bitterness, I feel blessing.
+- In the place of anger, I have found absolution.
+- And in the place of revenge, I have found reconciliation.
+- And my initial fury has slowly given way to forgiveness.
+- Almost a decade ago, I founded a children's charity called Heal the World.
+- The title was something I felt inside me.
+- Do I really believe that we can heal this world?
+- That is really that is riddled with war and hate and genocide even today?
+- A horrifying reminder of the guns and hatred that shot through Columbine almost 2 years ago.
+- Or children can beat a defenseless toddler to death like the tragic story of Jamie Bulger.
+- Of course I do.
+- Or I wouldn't be here tonight.
+- But it all begins with forgiveness.
+- Because to heal the world, we first have to heal ourselves.
+- And that's what I'm asking all of us to do tonight.
+- Live up to the fifth of the 10 Commandments.
+- Honor your parents by not judging them.
+- Give them the benefit of the doubt.
+- That is why I want to forgive my father and to stop judging him.
+- I want to forgive my father because I want a father.
+- And this is the only one that I've got.
+- In a world filled with the hate, we must still dare to hope.
+- In a world filled with anger, we must still dare to comfort.
+- In a world filled with despair, we must still dare to dream.
+- In a world filled with distrust, we must still dare to believe.
+- My friends, we are that world.
+- We are those children.
+- Mahatma Gandhi said, "The weak can never forgive.
+- Forgiveness is the attribute of the strong." Tonight, be strong.
+- Beyond being strong, rise to the greatest challenge of all, to restore that broken covenant.
+- We must all overcome whatever crippling effects our childhoods may have had on our lives.
+- We'll all be so much happier as a result.
+- And so, ladies and gentlemen, I conclude my remarks tonight with faith, with joy, and excitement.
+- From this day forward, let a new song be heard.
+- Let that new song be the sound of children laughing.
+- Let that new song be the sound of children playing.
+- Let that new song be the sound of children singing.
+- And let that new song be the sound of parents listening.
+
+---
+
+## 反面：这一份不能当闲聊样本
+
+牛津那些句子有排比，是因为他事先写了稿。**闲聊时他不排比，他重复同一句短话。**

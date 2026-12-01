@@ -1,0 +1,23 @@
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 打包与临时产物
+*.zip
+*.skill
+*.part.jsonl
+*.part.*
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 大件媒体（音视频不在本仓库，统一放 D:\MJ）
+_media/
+*.mp3
+*.mp4
+*.m4a
+*.webm
+*.wav

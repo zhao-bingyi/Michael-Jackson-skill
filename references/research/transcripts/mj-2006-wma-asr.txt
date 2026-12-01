@@ -1,0 +1,26 @@
+[Michael Jackson / World Music Awards 2006 · 伦敦 Earls Court]
+源：Dailymotion xnnjv (305s)
+取法：yt-dlp -f bestaudio -x --audio-format mp3 → audio_transcribe
+性质：电视转播成片（含颁奖礼现场声）
+等级：B（ASR 无标点、有错词；"104 billion" 应为 104 million）
+日期：2006-05-27（他获颁 Diamond Award）
+
+=== 转写原文（未整理，保留错词）===
+
+want to get that so. I want to thank the World Music Awards for having me tonight and I want to thank thank you I want to thank all of the fans for supporting me and supporting Kelly and Michelle of Destiny's child, I'd also like to thank my father, Matthew Knowles, my manager, my mother, my stas, my sister Angie, happy birthday Bbe. Thank you, God bless you. Hey! . To the World Music Awards and all my fans around the world, ladies and gentlemen, I am greatly humbled by this award I'd like to say when. When Quincy Jones and Bruce would D and Rod Timempberton myself created the thriller album, it was my dream that thriller would become the biggest selling album ever and God has answered my prayers 25 years later, thriller has become the biggest. Sellling album of all time with 104 billion so I thank God and you for the success, and there have been so many who have loved me and stood by me throughout the 42 years that I have been in entertainment business. I love you, thank you very much. There a lives. .
+
+=== 重要：这段音频里有两段不同人的致谢 ===
+
+前半段（从 "I want to thank the World Music Awards for having me tonight" 到 "happy birthday Bbe. Thank you, God bless you"）是 **Beyoncé** 的获奖致谢，不是 Michael Jackson。
+判据：提到 "Kelly and Michelle of Destiny's Child"、"my father, Matthew Knowles"、"my sister Angie"。
+
+后半段（从 "To the World Music Awards and all my fans around the world" 起）才是 Michael Jackson。
+
+★ 引用陷阱：整段 ASR 文本交给模型或人工，极易把 Beyoncé 那段当成他说的。
+★ 这是本项目第三次遇到「同一份材料里混着两个人的话」的问题（前两次：Quincy 复述被误标成他本人、播出片旁白与他在同一段里）。
+
+=== 待回听核对 ===
+"104 billion" → 应为 "104 million"（1.04 亿），ASR 数字误读。
+"Bruce would D" → Bruce Swedien。
+"Rod Timempberton" → Rod Temperton。
+"my stas" → 疑为 "my sisters" 或 "my staff"。

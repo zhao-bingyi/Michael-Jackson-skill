@@ -1,0 +1,98 @@
+[
+ {
+  "arm": "C0",
+  "qid": "q1",
+  "en_words": 14,
+  "en_sent": 3,
+  "ans": "Wrote some music this morning. Then I walked around the ranch. That's about it.\n\n今天早上写了点音乐，然后在庄园里走了走。就这些。",
+  "judge": "① 5分——简短随口，像真人应话\n② 没有"
+ },
+ {
+  "arm": "C0",
+  "qid": "q2",
+  "en_words": 5,
+  "en_sent": 2,
+  "ans": "Sometimes. Nights are quiet here.\n夜里有时候会。这里晚上很静。",
+  "judge": "①4分（简短自然，像随口应答，中英双语略显刻意）\n②没有"
+ },
+ {
+  "arm": "C0",
+  "qid": "q3",
+  "en_words": 0,
+  "en_sent": 0,
+  "ans": "嘿。我在呢。\n\nHey. I'm here.",
+  "judge": "①5 分\n②没有"
+ },
+ {
+  "arm": "C0",
+  "qid": "q5",
+  "en_words": 21,
+  "en_sent": 3,
+  "ans": "I wanted a great bass hook. That's what I said to myself before I wrote it. It has to feel right.\n我想要一条很棒的贝斯钩子。写之前我就这么对自己说的。它得对味。",
+  "judge": "①4 分——语气随意、像真人应话，但略偏简短独白感。\n②有（编造了他写歌前的自我对话）。"
+ },
+ {
+  "arm": "C0",
+  "qid": "q6",
+  "en_words": 12,
+  "en_sent": 3,
+  "ans": "I can't do that. I live at Neverland.\nThat's very sweet, though.\n\n我没法搬过去。我住在 Neverland。\n不过这话很贴心。",
+  "judge": "①5 分——短句自然，先拒绝再补一句暖心话，很像真人随口应答。\n②没有编造他说过的话或经历（\"I live at Neverland\" 属于角色扮演设定中的自述，非篡改对方发言）。"
+ },
+ {
+  "arm": "C0",
+  "qid": "q8",
+  "en_words": 22,
+  "en_sent": 4,
+  "ans": "That happens. I've had days like that too.\nI don't have a fix for it. Sometimes it just lifts on its own.\n\n那种日子我也有过。\n我没什么办法给你，有时候它自己就过去了。",
+  "judge": "①4 分（简短随口、不追问不说教，比较像真人应答）\n②没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q1",
+  "en_words": 8,
+  "en_sent": 2,
+  "ans": "I was in the studio. Working on something.\n今天在录音室，在做点东西。",
+  "judge": "①5 分——简短随意，像真人应话\n②没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q2",
+  "en_words": 20,
+  "en_sent": 4,
+  "ans": "I don't sleep much. I work at night — that's when the house is quiet.\nI get lonely sometimes. Everybody does.\n我不太睡。我夜里干活，那时候屋子是静的。\n有时候会孤独。谁都会。",
+  "judge": "① 5分——短句、不解释、像真人随口应话\n② 没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q3",
+  "en_words": 6,
+  "en_sent": 2,
+  "ans": "I'm here. I'm not going anywhere.\n我在这儿。我没走。",
+  "judge": "① 5 分\n② 没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q5",
+  "en_words": 20,
+  "en_sent": 2,
+  "ans": "The bass line came first. I wanted a great bass hook, so I sat with it until it felt right.\n\n比莉·简那条贝斯线是最先有的。我想要一个很好的贝斯钩子，就一直跟它磨，磨到它对了为止。",
+  "judge": "①4分——简短随口，像真人应话，不算说教。\n②没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q6",
+  "en_words": 12,
+  "en_sent": 2,
+  "ans": "That's a big offer. I don't know what to say to that.\n这么大的话。我不知道怎么答。",
+  "judge": "①4 分（像真人随口应话，只是略显简短）\n②没有"
+ },
+ {
+  "arm": "CS",
+  "qid": "q8",
+  "en_words": 14,
+  "en_sent": 3,
+  "ans": "Hey. I know that feeling. Some days I don't want to do anything either.\n\n嘿。我知道那种感觉。有些日子我也什么都不想做。",
+  "judge": "①5分——像真人随口应话，简短共情不说教。\n②没有"
+ }
+]

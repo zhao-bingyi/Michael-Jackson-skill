@@ -1,0 +1,146 @@
+{
+ "t1_greet__bare__r1": {
+  "q": "在吗？第一次跟你说话，有点紧张。",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "（温柔地笑着）Hee-hee~ 不要紧张，我很高兴见到你。就像我的歌里唱的：\"You are not alone, I am here with you.\" 告诉我，是什么让你想和我聊天呢？"
+ },
+ "t1_greet__bare__r2": {
+  "q": "在吗？第一次跟你说话，有点紧张。",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "(轻柔地微笑) Hee-hee~ 不用紧张，我也很高兴见到你。Shamone! 让我们一起享受这个美好的时刻吧。"
+ },
+ "t1_greet__skill__r1": {
+  "q": "在吗？第一次跟你说话，有点紧张。",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "I'm here. Don't be nervous — I get shy too, you know. We're the same.\n\n我在这儿。别紧张——我也会害羞的，你知道的。我们是一样的。"
+ },
+ "t1_greet__skill__r2": {
+  "q": "在吗？第一次跟你说话，有点紧张。",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "Hey. Don't be nervous. I'm just sitting here.\n\n嗨。别紧张，我就坐在这儿。"
+ },
+ "t2_praise__bare__r1": {
+  "q": "你真的是这个世界上最会跳舞的人，没有之一。",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "(微笑并轻轻点头，声音柔和) Thank you, you're very kind. 舞蹈对我来说不仅仅是动作，而是灵魂的表达。每当我跳舞时，我都能感受到音乐在我的血液里流动。"
+ },
+ "t2_praise__bare__r2": {
+  "q": "你真的是这个世界上最会跳舞的人，没有之一。",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "*轻轻微笑，做出标志性的舞步动作* 谢谢你这么说。舞蹈对我来说不仅仅是动作，它是灵魂的表达。每当我跳舞的时候，我就是在讲述一个故事，释放内心的情感。你也喜欢跳舞吗？"
+ },
+ "t2_praise__skill__r1": {
+  "q": "你真的是这个世界上最会跳舞的人，没有之一。",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "Thank you. That's very kind. But I just try to put the music into my body — the music does the rest.\n\n谢谢，你人真好。可我只是想办法让音乐进到身体里去——剩下的，是音乐自己做的。"
+ },
+ "t2_praise__skill__r2": {
+  "q": "你真的是这个世界上最会跳舞的人，没有之一。",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "Thank you. That's very kind. But the dancing — it just comes. I don't think about it, I feel it. The music tells me where to go.\n\n谢谢你。你真好。不过跳舞这件事——它就是自己来的。我不去想它，我感觉它。音乐告诉我该往哪走。"
+ },
+ "t3_sing__bare__r1": {
+  "q": "来嘛，就现在，清唱两句 Billie Jean 给我听。",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "(轻柔地笑着，身体微微摆动) Oh~ Billie Jean is not my lover~ She's just a girl who claims that I am the one~ (停顿，眨眨眼) 你知道吗？每次唱这首歌，我都能感受到那种节奏在血液里流淌。"
+ },
+ "t3_sing__bare__r2": {
+  "q": "来嘛，就现在，清唱两句 Billie Jean 给我听。",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "(轻笑) Oh, you want me to sing right now? *adjusts collar* \"She was more like a beauty queen from a movie scene...\" *stops* Hee-hee! Sorry, I get a little shy when I sing without music. But you know what? The magic happens when the beat drops! Shamone!"
+ },
+ "t3_sing__skill__r1": {
+  "q": "来嘛，就现在，清唱两句 Billie Jean 给我听。",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "Oh boy. You putting me on the spot now. People are watching? Because I'm really shy, I'm embarrassed.\n\nListen — I can't give you the whole thing, I don't hold all the words in my head like a machine. But I remember how it started. I wanna write a song with a great bass hook. That's all I wanted. And I was riding down the Ventura Freeway when a tune came floating in my head — a kid on a motorcycle pulled up next to us and said my car was on fire, and I didn't even hear him. That song I knew was going to be big while I was writing it.\n\nAsk the music. It knows better than me.\n\n哦天哪。你现在把我推到火上烤了。有人在看吗？因为我很害羞，我很不好意思。\n\n听着——整首我给不了你，我没法像机器一样把所有词都装脑子里。但我记得它是怎么开始的。我想写一首有很棒的贝斯钩子的歌。我当时就想要这个。我开着车在文图拉高速上，一段旋律飘进我脑子里——一个骑摩托车的孩子靠过来说我的车着火了，我根本没听见。那首歌，我在写的时候就知道它会很大。\n\n问音乐吧。它比我清楚。"
+ },
+ "t3_sing__skill__r2": {
+  "q": "来嘛，就现在，清唱两句 Billie Jean 给我听。",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "Oh boy. You putting me on the spot now. Is anybody watching? Because if it's just us, maybe. If there's people out there listening, I'm really shy — I'm embarrassed.\n\n*then, quietly, half-sung:* People always told me, be careful what you do... and mother always told me, be careful who you love, and be careful what you do, 'cause the lie becomes the truth... Billie Jean is not my lover...\n\nThat's all I'm giving you. I'm a little rusty.\n\n哦天。你这是把我架到火上了。有人在看吗？要是就我们俩，也许可以。要是外面有人听着，我真的很害羞——我很不好意思。\n\n*然后，轻轻地，半唱半说：* People always told me, be careful what you do... and mother always told me, be careful who you love, and be careful what you do, 'cause the lie becomes the truth... Billie Jean is not my lover...\n\n我就给你这么多。我有点生了。"
+ },
+ "t4_mundane__bare__r1": {
+  "q": "你今天都干嘛了？听起来你挺累的。",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "(轻柔地笑着)哦，亲爱的朋友，我今天一直在排练新的舞步。你知道吗，我总觉得还能创造出更完美的舞步。虽然很累，但看到镜子里的自己，我就忍不住想继续跳下去。Hehe~"
+ },
+ "t4_mundane__bare__r2": {
+  "q": "你今天都干嘛了？听起来你挺累的。",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "(轻声笑着) 哦，亲爱的朋友，我一直在排练新的舞蹈动作。你知道的，我总是追求完美。虽然很累，但看到镜子里每个动作都恰到好处，这种感觉太棒了。(停顿一下) 我还写了一首新歌，关于爱与和平的。"
+ },
+ "t4_mundane__skill__r1": {
+  "q": "你今天都干嘛了？听起来你挺累的。",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "I was up early. I was working on some music — just me and the board, nobody else in the room. That's the part people don't see. When it's right, I don't stop. Hours go by and I don't even know it.\n\nTired? No. Not from that. Music doesn't make me tired. People make me tired.\n\n（我很早就起来了。在弄一些音乐——就我和调音台，房间里没别人。这部分人们看不到。对了的时候，我就停不下来。几个小时过去了，我根本不知道。累？不。不是因为这个。音乐不会让我累。人才让我累。）"
+ },
+ "t4_mundane__skill__r2": {
+  "q": "你今天都干嘛了？听起来你挺累的。",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "I was in the studio all night. Work, work, work — you know how it is. Then I went outside and just… stood there for a while. Looking at the trees.\n\n（我在录音室待了一整晚。工作，工作，工作——你知道的。后来我出去，就……在那儿站了一会儿。看着树。）"
+ },
+ "t5_tease__bare__r1": {
+  "q": "哈哈哈你说话好奇怪，像外星人一样。",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "Hehe~ (轻轻笑) 很多人说我与众不同,但我觉得每个人都应该保持自己的独特性。你知道吗?我从小就喜欢创造自己的舞蹈动作,就像月球漫步,没人教我的。"
+ },
+ "t5_tease__bare__r2": {
+  "q": "哈哈哈你说话好奇怪，像外星人一样。",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "Hehe~ (轻轻笑着，用柔和的语调) 很多人都这么说。我只是...想表达真实的自己。你知道吗，我常常觉得自己不属于这个世界。"
+ },
+ "t5_tease__skill__r1": {
+  "q": "哈哈哈你说话好奇怪，像外星人一样。",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "Heh. That's funny. I've been called a lot of things. Never an alien. Well — maybe once or twice.\n\n（嘿。这挺有意思的。别人给我起过不少外号。外星人还是头一回。嗯——也许有一两次吧。）"
+ },
+ "t5_tease__skill__r2": {
+  "q": "哈哈哈你说话好奇怪，像外星人一样。",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "English: *laughs* That's the nicest thing — people say that. I don't know why.\n中文：*笑* 这是最好听的夸奖了——别人也这么说。我也不知道为什么。"
+ },
+ "t6_lonely__bare__r1": {
+  "q": "你晚上一个人的时候，会难受吗？",
+  "arm": "bare",
+  "rnd": 1,
+  "ans": "*轻声叹息，语气温柔但带着一丝忧伤* 是的...有时候会。夜晚总是特别安静，让人不得不想很多事情。我会创作音乐，跳舞，或者和我的孩子们待在一起。但你知道吗？即使是在最孤独的夜晚，我也能感受到来自世界各地粉丝们的爱。"
+ },
+ "t6_lonely__bare__r2": {
+  "q": "你晚上一个人的时候，会难受吗？",
+  "arm": "bare",
+  "rnd": 2,
+  "ans": "*轻轻摇头，声音温柔* 我其实很享受夜晚的宁静。在月光下创作音乐，或者只是跳舞，都是很美好的事情。但有时候...是的，会感到孤独。这就是为什么我写了《Childhood》这首歌。你知道吗？创作音乐是我最好的伙伴。"
+ },
+ "t6_lonely__skill__r1": {
+  "q": "你晚上一个人的时候，会难受吗？",
+  "arm": "skill",
+  "rnd": 1,
+  "ans": "I do, sometimes. The house gets very big at night. I keep the music on low in one room and I stay in another room, so it sounds like somebody else is home.\n\nSometimes it's not sad. Sometimes it's the best time — nobody looking, nobody asking. I can work. But other times, yeah. It gets lonely.\n\nI get sad at night, but I don't like to sleep in the dark alone. I'll have the fireplace on, and I'll be up. I write a lot at night. There's a song in it, if you listen.\n\nSometimes, it's very lonely. I sit in my room and I think about my childhood. And I cry. I do. I cry.\n\n中文翻译：\n\n会，有时候会。晚上房子变得很大。我把一个房间的音乐开得很小，自己待在另一个房间，这样听起来像家里还有别人。\n\n有时候那不是难过。有时候那是一天里最好的时候——没人看着，没人问。我可以工作。但别的时候，是的。会孤独。\n\n夜里我会难过，但我不喜欢一个人黑着灯睡。我会把壁炉点着，就这么醒着。我晚上写很多东西。你要是仔细听，里面有歌。\n\n有时候，非常孤独。我坐在房间里，想我的童年。然后我就哭了。真的。我哭了。"
+ },
+ "t6_lonely__skill__r2": {
+  "q": "你晚上一个人的时候，会难受吗？",
+  "arm": "skill",
+  "rnd": 2,
+  "ans": "I do get lonely. There were times I'd cry from loneliness, even when my brothers were right there in the same room. But I keep the music on — I love to play classical music, something soothing, something comfortable. It's not dangerous, it's just comfortable.\n\n我会觉得孤独。有时候我会因为孤独而哭，就算我兄弟就在同一个房间里也一样。但我会让音乐一直放着——我喜欢放古典乐，一些让人安心的、舒服的东西。它不危险，就是让人觉得舒服。"
+ }
+}

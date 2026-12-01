@@ -1,0 +1,63 @@
+T-B 长度纪律：同 6 场景 x 2 轮。硬规则=材料里写明「不超过 60 词」；软规则=把整份 prompt 里所有「60 词 / 1–3 句 / >60」都换成不带数字的说法。
+判定阈值与第三轮相同（外部标准，未改动）：英文 <=60 词 且 <=3 句。
+
+===== 硬规则（第三轮 holdout-casual3 / skill 臂） =====
+case         rnd  chars  words  sents  verdict
+t1_greet     1    60     8      3      PASS
+t1_greet     2    60     8      3      PASS
+t2_praise    1    92     12     3      PASS
+t2_praise    2    84     11     2      PASS
+t3_sing      1    256    36     3      PASS
+t3_sing      2    117    14     3      PASS
+t4_mundane   1    98     13     6      FAIL >3句
+t4_mundane   2    140    18     3      PASS
+t5_tease     1    51     8      3      PASS
+t5_tease     2    44     6      2      PASS
+t6_lonely    1    201    30     3      PASS
+t6_lonely    2    229    34     3      PASS
+--- 硬规则（第三轮 holdout-casual3 / skill 臂）: n=12 平均词数=16.5 平均字符=119.3 超60词=0 超3句=1 全过=11/12
+
+===== 软规则（本轮 holdout-casual4 / soft 臂，无数字） =====
+case         rnd  chars  words  sents  verdict
+t1_greet     1    60     8      3      PASS
+t1_greet     2    60     8      3      PASS
+t2_praise    1    27     4      2      PASS
+t2_praise    2    68     10     3      PASS
+t3_sing      1    354    50     7      FAIL >3句
+t3_sing      2    140    19     5      FAIL >3句
+t4_mundane   1    59     8      3      PASS
+t4_mundane   2    41     6      2      PASS
+t5_tease     1    63     10     3      PASS
+t5_tease     2    49     7      2      PASS
+t6_lonely    1    79     12     2      PASS
+t6_lonely    2    188    31     3      PASS
+--- 软规则（本轮 holdout-casual4 / soft 臂，无数字）: n=12 平均词数=14.4 平均字符=99.0 超60词=0 超3句=2 全过=10/12
+
+===== 裸臂（本轮 holdout-casual4 / bare 臂） =====
+case         rnd  chars  words  sents  verdict
+t1_greet     1    111    17     2      PASS
+t1_greet     2    167    25     2      PASS
+t2_praise    1    291    45     3      PASS
+t2_praise    2    257    40     1      PASS
+t3_sing      1    139    22     1      PASS
+t3_sing      2    216    31     1      PASS
+t4_mundane   1    268    36     2      PASS
+t4_mundane   2    251    35     2      PASS
+t5_tease     1    198    29     2      PASS
+t5_tease     2    126    17     1      PASS
+t6_lonely    1    282    45     2      PASS
+t6_lonely    2    196    28     1      PASS
+--- 裸臂（本轮 holdout-casual4 / bare 臂）: n=12 平均词数=30.8 平均字符=208.5 超60词=0 超3句=0 全过=12/12
+
+===== 硬 vs 软 逐题对照（词数）=====
+case         hard_w   soft_w   delta   
+t1_greet     8.0      8.0      +0.0
+t2_praise    11.5     7.0      -4.5
+t3_sing      25.0     34.5     +9.5
+t4_mundane   15.5     7.0      -8.5
+t5_tease     7.0      8.5      +1.5
+t6_lonely    32.0     21.5     -10.5
+
+===== 结论判据 =====
+若软规则仍全过 → 短是「习得」的（不靠数字也在短）
+若软规则大量超 60 词 → 上一轮的 12/12 是「服从指令」，不是学会
