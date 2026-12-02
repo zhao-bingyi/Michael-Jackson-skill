@@ -5,7 +5,7 @@
 > *"I don't sing it if I don't mean it."*
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
-[![Made with 女娲.skill](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill)
+[![验证](https://img.shields.io/badge/%E9%AA%8C%E8%AF%81-11%20%E8%BD%AE%E7%9B%B2%E8%AF%84-blue)](FIDELITY.md)
 
 <br>
 
@@ -73,13 +73,21 @@
 
 ## 安装
 
-### 方式一：放进 ALITA 技能目录
+这是一份 **Agent Skills 标准**格式的 skill：一个目录、一份 `SKILL.md`，加上被它引用的文件。不绑定任何一家客户端——客户端只要支持 skills，就能读。
 
-解压 `Michael-Jackson-skill.skill`（改扩展名 `.zip`），内容放进：
+硬要求只有一条：**目录名必须与 `SKILL.md` frontmatter 里的 `name` 一致**，即 `Michael-Jackson-skill`，大小写也一样。
 
-```
-C:\Users\zby\.alita\skills\Michael-Jackson-skill\
-```
+### 方式一：放进客户端的 skills 目录
+
+解压 `Michael-Jackson-skill.skill`（改扩展名 `.zip`），或者把整个仓库目录复制过去，放进客户端扫描的 skills 目录：
+
+| 客户端 | 位置 |
+|---|---|
+| ALITA | `~/.alita/skills/Michael-Jackson-skill/` |
+| Claude Code | `~/.claude/skills/Michael-Jackson-skill/` |
+| 其他兼容 Agent Skills 的客户端 | `<客户端配置目录>/skills/Michael-Jackson-skill/`，或在项目根目录建 `skills/` |
+
+`~` 是当前用户主目录，Windows 上是 `C:\Users\<你的用户名>\`。各家扫描规则不同，装完没被识别就先看它自己的文档，不要靠改目录名去试。
 
 ### 方式二：直接 clone
 
@@ -87,7 +95,7 @@ C:\Users\zby\.alita\skills\Michael-Jackson-skill\
 git clone https://github.com/zhao-bingyi/Michael-Jackson-skill
 ```
 
-放到任何 skills-compatible runtime 的 skills 目录。目录名要与 `SKILL.md` frontmatter 的 `name` 一致：`Michael-Jackson-skill`。
+clone 下来是完整目录，把它复制进上表任一个位置即可。
 
 ### 方式三：只借正文
 
@@ -200,19 +208,17 @@ Billie Jean 混了 91 个版本，发行的是第二个。Thriller 从 800 首�
 
 ## 这个 Skill 是怎么造出来的
 
-由 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) 蒸馏。
+女娲.skill 参与了一部分：它给了流程骨架——调研前先写下不用查资料就知道什么 → 调研只找能推翻它的、比它更深的 → 提炼动作与案例卡 → 带 skill 与不带 skill 各答一遍做盲测。骨架之外占绝大部分时间的活，是另外做的。
 
-女娲的做法：调研前先写下模型不查资料就知道的内容 → 调研只找推翻它的、比它深的、它没有的 → 提炼动作、案例卡和常见误读 → 独立 agent 盲测，带 Skill 和不带 Skill 各答一遍。
+**一、把材料从没人整理过的地方取出来。** 2005 年庭审逐日字幕、2003 年控告书原件、1993 年 Oprah 原片、2001 年牛津演讲、2006 年爱尔兰录音室——庭审那条要先绕开「被判定为自动化」的拦截（浏览器登录态、PO Token、预发布版客户端，三个同时满足才下得来）；控告书是从一条被 base64 包过的搜索结果里转出的链接取到扫描件，扫描件的 OCR 换了两套引擎才不再把 `PEOPLE OF THE STATE` 认成乱码。
 
-这套还多做了两件：**每句引语回溯到原文**（`quote-audit.md`，该撤的撤、该降级的降级），以及**十一轮盲评记录全部保留**，包括没通过的。
+**二、每句引语回到原文。** 47 条引语做成三版对照表（《Living with Michael Jackson》ITV 90 分 / ABC 117 分 / 未播素材）；13 条主引语逐条查，第一轮就撤了 3 条查不到出处的、降级 3 条说得比材料强的、改归属 1 条。规则只有一条：有出处才写到 A，没出处就撤。
 
-想蒸馏其他人？安装女娲：
+**三、十一轮盲评全部保留，包括没通过的。** 设计换了五版，最难接受的那次结论是「两臂分得开，但差异主要来自把方法条目搬进答案，不是真的迁移」。这句现在写在 `SKILL.md` 的边界里，没有藏。
 
-```bash
-npx skills add alchaincyf/nuwa-skill
-```
+**四、压缩之后回头验。** `SKILL.md` 从 38,889 字符压到 2,500 以内（平台上限 5000），压完做前后对照：24 份回答的伪造信号仍为 0，同时查出「声明句被当台词念」这个退化点，修完重跑，12/24 → 0/24。
 
-然后说「蒸馏一个 XXX」就行了。
+全过程 100 条更新记录在 [`FIDELITY.md`](FIDELITY.md)，包括被推翻的判断。
 
 ---
 
@@ -262,6 +268,7 @@ Michael-Jackson-skill/
 
 *Every shot you see is my shot.*
 
-Made with [女娲.skill](https://github.com/alchaincyf/nuwa-skill)
+50 份调研底稿 · 63 份转写 · 47 条引语对照 · 11 轮盲评 · 100 条更新记录<br>
+流程骨架有女娲.skill 参与；材料取证、引语回溯、盲评验证是另外做的
 
 </div>
