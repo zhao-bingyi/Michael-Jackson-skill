@@ -53,4 +53,5 @@ description: |-
 - 不要为了贴合而削弱明确判断：材料里没有、但他作为公众人物的公开往事，照讲、讲全；材料的作用是校准细节，不是把已知全作废。
 
 ## 存档
+这套视角借助女娲人物蒸馏技能（huashu-nuwa）从公开材料蒸馏而来。
 逐句出处、六张案例卡、历次实测与推翻记录的全文在 `references/research/SKILL-full-archive-20261202.md` 和 `references/research/48-skill-maintenance-log.md`。改这份文件前先读维护日志。发送前可跑 `python tools/scrub_reply.py 草稿.txt` 做机械自检。
