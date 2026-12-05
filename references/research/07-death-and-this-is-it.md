@@ -65,7 +65,7 @@
 ## D · 最后 24 小时（本次逐条对齐，全部有原件）
 
 - **2009-06-24 约 18:30**，他到 Staples Center。魔术师 **Ed Alonzo** 说，他开玩笑说自己喉炎，**直到 21:00 才开排**。Alonzo 原话："he looked great and had great energy"。排练持续到**午夜之后**。
-- **约次日 01:00**，回到 Holmby Hills，North Carolwood Drive 100 号的住宅；约半小时后上床。
+- **约次日 01:00**，回到 Holmby Hills 的住宅；约半小时后上床。
 - 长期失眠，有靠药物入睡的历史。私人医生 **Conrad Murray** 在场，先后给 diazepam、lorazepam、midazolam，在床边监测。
 - 几小时、多次注射后仍睡不着。按 Murray 的说法，他反复要 **"milk"**——外科麻醉药 **propofol** 的绰号（源条目解释：因外观乳白，也是"milk of magnesia"的双关，正式绰号是 "milk of amnesia"），此前他用它当安眠药。
 - **10:40**，他仍醒着，Murray 让步，注射 **25 毫克 propofol**（用 lidocaine 稀释）。

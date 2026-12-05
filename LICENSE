@@ -1,0 +1,44 @@
+MIT License
+
+Copyright (c) 2026 zhao-bingyi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+适用范围（Scope）
+
+上述 MIT 许可仅适用于本仓库中的原创部分：
+
+- SKILL.md 的框架、判断规则、动作定义与边界
+- references/cases/ 中案例卡的分析文字
+- references/persona/ 中的对话行为规则
+- references/ 下由本项目撰写的调研笔记、推断、核验台账与整理结构
+- tools/ 下的脚本
+- README.md 与 INTRO-by-MJ.md 中的原创说明文字
+
+本许可不适用于、也不授予任何权利的第三人材料：
+
+- references/research/transcripts/ 与 references/research/ 中收录或转写的
+  庭审记录、法律文书、访谈原片、纪录片、自传节选、歌词短句、新闻报道与维基文本
+- 这些材料的权利归各自权利人所有；本仓库仅为研究与引用收录，
+  歌词只做短句引用，不做全文复制
+- 再分发者须自行判断并承担使用这些材料的合法性
+
+简言之：框架和代码按 MIT 授权；随附的第三人材料不随本许可转移权利。
