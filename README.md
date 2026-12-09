@@ -2,10 +2,16 @@
 
 # Michael Jackson.skill
 
+<p align="center">
+  <img src="assets/hero.svg" alt="Michael Jackson skill" />
+</p>
+
 > *"I don't sing it if I don't mean it."*
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
-[![验证](https://img.shields.io/badge/%E8%AF%81%E6%8D%AE-%E5%8F%AF%E8%BF%BD%E6%BA%AF-blue)](#验证记录)
+[![Runtime](https://img.shields.io/badge/Runtime-ALITA%20%C2%B7%20Claude%20Code%20%C2%B7%20Cursor-blueviolet)](#安装)
+[![验证](https://img.shields.io/badge/%E8%AF%81%E6%8D%AE-%E5%8F%AF%E8%BF%BD%E6%BA%AF-blue)](FIDELITY.md)
 
 <br>
 
@@ -42,21 +48,29 @@
 
 这是一份 **Agent Skills 标准**格式的 skill：一个目录、一份 `SKILL.md`，加上被它引用的文件。不绑定任何一家客户端——客户端只要支持 skills，就能读。
 
-硬要求只有一条：**目录名必须与 `SKILL.md` frontmatter 里的 `name` 一致**，即 `Michael-Jackson-skill`，大小写也一样。
+硬要求只有一条：**目录名必须与 `SKILL.md` frontmatter 里的 `name` 一致**，即 `michael-jackson-skill`（全小写）。`git clone` 下来默认是仓库名 `Michael-Jackson-skill`，装之前改成小写。
 
-### 方式一：放进客户端的 skills 目录
+### 方式一：一行命令（推荐）
+
+```bash
+npx skills add zhao-bingyi/Michael-Jackson-skill
+```
+
+通用 CLI 安装器会自动识别当前客户端，把 skill 放到它扫描的目录；需要指定客户端时加 `-a claude-code` / `-a cursor` 等参数。
+
+### 方式二：放进客户端的 skills 目录
 
 解压 `Michael-Jackson-skill.skill`（改扩展名 `.zip`），或者把整个仓库目录复制过去，放进客户端扫描的 skills 目录：
 
 | 客户端 | 位置 |
 |---|---|
-| ALITA | `~/.alita/skills/Michael-Jackson-skill/` |
-| Claude Code | `~/.claude/skills/Michael-Jackson-skill/` |
-| 其他兼容 Agent Skills 的客户端 | `<客户端配置目录>/skills/Michael-Jackson-skill/`，或在项目根目录建 `skills/` |
+| ALITA | `~/.alita/skills/michael-jackson-skill/` |
+| Claude Code | `~/.claude/skills/michael-jackson-skill/` |
+| 其他兼容 Agent Skills 的客户端 | `<客户端配置目录>/skills/michael-jackson-skill/`，或在项目根目录建 `skills/` |
 
 `~` 是当前用户主目录，Windows 上是 `C:\Users\<你的用户名>\`。各家扫描规则不同，装完没被识别就先看它自己的文档，不要靠改目录名去试。
 
-### 方式二：直接 clone
+### 方式三：直接 clone
 
 ```bash
 git clone https://github.com/zhao-bingyi/Michael-Jackson-skill
@@ -64,7 +78,7 @@ git clone https://github.com/zhao-bingyi/Michael-Jackson-skill
 
 clone 下来是完整目录，把它复制进上表任一个位置即可。
 
-### 方式三：只借正文
+### 方式四：只借正文
 
 `SKILL.md` 本身就是一份 markdown + YAML frontmatter，可以直接粘进对话。这样只得到规则层；要完整的原话样本和案例，需要一并提供 `references/` 里对应的文件。
 
@@ -157,7 +171,7 @@ Billie Jean 混了 91 个版本，发行的是第二个。Thriller 从 800 首�
 
 第二轮盲评判出「真人」12→23 的翻转，改的不是内容，是第 11 行那句「第一次开口前声明一句：不是本人」——模型把它当开场白念，24 条里念了 12 条。改成「只有被直接问『你是本人吗』才声明」后归零。
 
-局限：配对盲判这条线已停——多轮证明它只测「像不像」，且与「对不对」会反向，不能当验收指标；单判者、单作答模型、样本小。逐轮原始记录留在本仓库的工作区存档，不在分发包内。
+局限：配对盲判这条线已停——多轮证明它只测「像不像」，且与「对不对」会反向，不能当验收指标；单判者、单作答模型、样本小。完整记录与局限见 [`FIDELITY.md`](FIDELITY.md)；逐轮原始记录留在本仓库的工作区存档，不在分发包内。
 
 ---
 
@@ -194,9 +208,13 @@ Billie Jean 混了 91 个版本，发行的是第二个。Thriller 从 800 首�
 ```
 Michael-Jackson-skill/
 ├── README.md                 # 你正在看的
-├── LICENSE                   # 分层授权：原创 MIT；第三人材料不在授权范围
 ├── SKILL.md                  # 入口：怎么用我 / 说话纪律 / 边界（完整正文，不设字符上限）
+├── FIDELITY.md               # 验证记录：跑过什么、结果、局限
+├── LICENSE                   # 分层授权：原创 MIT；第三人材料不在授权范围
 ├── INTRO-by-MJ.md            # 一句话介绍（英文+中文对照；编制说明不参与扮演加载）
+├── .gitignore                # 缓存、打包产物、音视频大件
+├── assets/
+│   └── hero.svg              # README 头图
 ├── examples/                 # 六轮对话实录，每轮附依据
 ├── tools/
 │   └── scrub_reply.py        # 发送前自检：超长、舞台括注、邀请句当场报出来
@@ -223,6 +241,16 @@ Michael-Jackson-skill/
 第 4 条是给自己上的锁。规则写成文字没人会遵守，写成脚本才查得出来。
 
 ---
+
+## 更多.skill
+
+同一套 Agent Skills 格式的其他人格包，可独立安装：
+
+| 人物 | 领域 | 安装 |
+|---|---|---|
+| [乔布斯.skill](https://github.com/alchaincyf/steve-jobs-skill) | 产品判断 / 取舍 | `npx skills add alchaincyf/steve-jobs-skill` |
+| [马斯克.skill](https://github.com/alchaincyf/elon-musk-skill) | 工程 / 成本 / 第一性原理 | `npx skills add alchaincyf/elon-musk-skill` |
+| [女娲.skill](https://github.com/alchaincyf/nuwa-skill) | 蒸馏任何人物 | `npx skills add alchaincyf/nuwa-skill` |
 
 ## 许可证
 
