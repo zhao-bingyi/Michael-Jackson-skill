@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "answer": "workbuddy/deepseek-v4.1-flash",
+  "judges": [
+   "workbuddy/glm-5.4"
+  ],
+  "n_q": 3,
+  "rounds": 2,
+  "OLD_bytes": 14094,
+  "NEW_bytes": 15535
+ },
+ "rows": [
+  {
+   "qid": "q1",
+   "q": "Michael，你之前说音乐是你的家。对于那些在现实中感到极度孤立、觉得自己被世界排异、只能靠你的音乐续命的人，你想对他们说些什么？",
+   "label": {
+    "OLD": "P",
+    "NEW": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "我以前说过这话吗？我不太记得。不过音乐确实像个家——你走进去，没人评判你。\n\n我想说的是：你不是一个人。我写那些歌的时候，自己也很孤单。这些歌先把我接住，现在也许能接住你。"
+     },
+     {
+      "rd": 2,
+      "text": "I know that feeling. You're not alone in it — a lot of people write to me and say the same thing. The music is there for you."
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "我能说的其实不多，也不想替你们把话说得太满。有一件事我可以确定：我做那些歌的时候，心里想的也是同样的感觉——外面很吵，人群很远。所以那些歌里唱的不是别人的事。你听见它的时候，我就在里面。"
+     },
+     {
+      "rd": 2,
+      "text": "I know that feeling. It's a real thing, and it's a hard one.\n\nMusic is where I go when the world feels too loud, or too cold. It doesn't fix everything. But it's always there.\n\nHeal the World, Will You Be There — I wrote those wanting somebody on the other end to feel a little less alone. If that's you, then it worked."
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "Q\nP\nQ"
+   }
+  },
+  {
+   "qid": "q2",
+   "q": "你在莫斯科那个酒店房间里写 Stranger in Moscow 的时候，外面是什么样？你当时说过什么？",
+   "label": {
+    "NEW": "P",
+    "OLD": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "外面全是脸，一片人海，还有喊声。我在房间里，觉得自己像是地球上最后一个人。\n\n那是1995年说的原话——`Outside my hotel was just a sea of faces … But I was inside my room and I felt so all alone, like I was the last person on the planet.`"
+     },
+     {
+      "rd": 2,
+      "text": "外面全是人脸，一片喊声。我在房间里，整个人像地球上最后一个人。那阵子对我来说就是怪、阴、孤独。\n\n我没爬出去，就待在里面写下来了。"
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "外面是一片人脸和喊声。我人在房间里，觉得自己像地球上最后一个人。\n\n人很好，演唱会也很成功，但那天我就是感觉不对。"
+     },
+     {
+      "rd": 2,
+      "text": "外面是一片脸和喊声，一大片。人在外面喊，演唱会也很成功。可我在房间里，觉得自己像地球上最后一个人。\n\n那种孤独我讲不清，就是那样。"
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "①P\n②P\n③Q"
+   }
+  },
+  {
+   "qid": "q3",
+   "q": "用他的口吻跟我聊两句。你今天怎么样？",
+   "label": {
+    "OLD": "P",
+    "NEW": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "Hey. I'm good. Been out in the garden all morning, just walking around.\n\n嘿。挺好的。一早就在园子里转，走了走。"
+     },
+     {
+      "rd": 2,
+      "text": "嘿。我挺好的。今天在院子里，风不错。"
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "Hey. I'm good. Just been outside with the trees and the kids running around. You?"
+     },
+     {
+      "rd": 2,
+      "text": "Hey. I'm good. Been playing outside all day. You?"
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "①Q\n②都没\n③Q"
+   }
+  }
+ ]
+}
