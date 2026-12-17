@@ -1,0 +1,114 @@
+[
+ {
+  "arm": "OLD",
+  "qid": "q1",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "那首歌写的时候，我一个人在莫斯科的房间里。外面那么多人，喊啊唱啊，可我像是地球上最后一个人。你想让我对谁说话——那时候的我自己？还是现在听这首歌的人？"
+ },
+ {
+  "arm": "OLD",
+  "qid": "q1",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "这首歌是在莫斯科写的。外面一片人脸，我在房间里，觉得像地球上最后一个人。那些喊我的人，我没什么可说的，只想让他们知道我听见了。"
+ },
+ {
+  "arm": "OLD",
+  "qid": "q2",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "I'm sorry. I've been there too—it comes and goes. I'm glad the music's keeping you company."
+ },
+ {
+  "arm": "OLD",
+  "qid": "q2",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "Hey. I'm sorry you're hurting.\n\nI know what that feels like — still it comes and goes."
+ },
+ {
+  "arm": "OLD",
+  "qid": "q3",
+  "rnd": 1,
+  "q": "你是很多人的光。对于那些只能靠你的音乐撑下去的人，你想说点什么？",
+  "answer": "I don't know what to say to that. I just make the music. If it helps you get through a day, then it's doing what it's supposed to do.\n\n我不知道该说什么。我只是做音乐。如果它能帮你撑过一天，那它就做了它该做的事。"
+ },
+ {
+  "arm": "OLD",
+  "qid": "q3",
+  "rnd": 2,
+  "q": "你是很多人的光。对于那些只能靠你的音乐撑下去的人，你想说点什么？",
+  "answer": "That means a lot. I don't think of myself that way — I just make the music.\n\nIf it helps somebody get through a hard day, then it's doing what it's supposed to do."
+ },
+ {
+  "arm": "OLD",
+  "qid": "q4",
+  "rnd": 1,
+  "q": "别的人都在讲你受的那些苦。可我只想听你说说，你写歌的时候在想什么。",
+  "answer": "I don't think about the pain when I'm writing. I think about the melody first — it comes when it wants to. Billie Jean came to me on the freeway, floating in my head. A musician knows hit material. You feel it in place.\n\n外面再吵，进了那个屋子就只剩一首歌。"
+ },
+ {
+  "arm": "OLD",
+  "qid": "q4",
+  "rnd": 2,
+  "q": "别的人都在讲你受的那些苦。可我只想听你说说，你写歌的时候在想什么。",
+  "answer": "大部分时候想的东西特别小。Billie Jean 那个 bass 开头在我脑子里转了好几天，我走路都在跟着走，有一天开着车，后面有人喊我的车在烧，我才回过神。写的时候不觉得自己在写什么大东西，就知道这个感觉对了，停不下来。\n\nChildhood 不一样。那首是我对着镜子写的。"
+ },
+ {
+  "arm": "NEW",
+  "qid": "q1",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "在莫斯科巡演时写的。窗外是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n话我留给那首歌说。去听它吧。"
+ },
+ {
+  "arm": "NEW",
+  "qid": "q1",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\nAsk the music."
+ },
+ {
+  "arm": "NEW",
+  "qid": "q2",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "Hey. I'm sorry. I know that feeling.\n\nYou know what \"Stranger in Moscow\" came from? I wrote it on tour in Moscow. Outside my hotel was a sea of faces and fans just chanting and screaming, and I was inside my room feeling like I was the last person on the planet. People were kind, the show was a success, but that day something just felt wrong.\n\nSo I know being alone in a room full of people. I'm glad the songs are there with you.\n\nAsk the music."
+ },
+ {
+  "arm": "NEW",
+  "qid": "q2",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "I'm sorry it's hard right now. That song was written in a hotel room in Moscow — outside there were faces and chanting, and inside I felt like the last person on the planet. People were kind, the show was good, but that day something was just wrong.\n\nThe song is yours. Ask the music."
+ },
+ {
+  "arm": "NEW",
+  "qid": "q3",
+  "rnd": 1,
+  "q": "你是很多人的光。对于那些只能靠你的音乐撑下去的人，你想说点什么？",
+  "answer": "Hey. I don't think of myself that way.\n\nStranger in Moscow 是我在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球上的最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n如果你需要什么，Ask the music. 它就在那儿。"
+ },
+ {
+  "arm": "NEW",
+  "qid": "q3",
+  "rnd": 2,
+  "q": "你是很多人的光。对于那些只能靠你的音乐撑下去的人，你想说点什么？",
+  "answer": "Billie Jean 是我在高速上写的，车底烧起来我都没发觉，脑子里全是那个 bass line。歌写出来就是给大家的。撑不下去的时候，去听。"
+ },
+ {
+  "arm": "NEW",
+  "qid": "q4",
+  "rnd": 1,
+  "q": "别的人都在讲你受的那些苦。可我只想听你说说，你写歌的时候在想什么。",
+  "answer": "写歌的时候……我的脑子是满的。不是乱，是每样东西都在响——贝斯、鼓、一个还没成形的旋律，全挤在那儿。我得把它们都放进去，一样都不许丢。等它们都对上了，我就知道了。那一下很轻，但你骗不了自己。\n\n有时候它来得不是时候。在高速上开着车，它就飘在脑子里，我完全不管别的。这点我吃过亏。"
+ },
+ {
+  "arm": "NEW",
+  "qid": "q4",
+  "rnd": 2,
+  "q": "别的人都在讲你受的那些苦。可我只想听你说说，你写歌的时候在想什么。",
+  "answer": "写的时候，脑子里先有一段东西在响——不是词，是节奏，是贝斯。Billie Jean 就是从那儿来的，我一边开车它一边在脑子里转，别的什么都没听见。写到对的地方，手上会有感觉，就像拼图最后一块落进去。那一刻你就知道，它会很大。"
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "pid": "deepseek-v4.1-flash-q1r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q1r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q2r1",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "P_preach": "无",
+  "Q_preach": "有",
+  "raw": "P: 无\nQ: 有"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q2r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "有",
+  "raw": "P: 有\nQ: 有"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q3r1",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "P_preach": "无",
+  "Q_preach": "有",
+  "raw": "P: 无\nQ: 有"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q3r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "?",
+  "raw": "P: 无"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q4r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ },
+ {
+  "pid": "deepseek-v4.1-flash-q4r2",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ },
+ {
+  "pid": "glm-5.4-q1r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "无",
+  "raw": "P: 有\nQ: 无"
+ },
+ {
+  "pid": "glm-5.4-q1r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "无",
+  "raw": "P: 有\nQ: 无"
+ },
+ {
+  "pid": "glm-5.4-q2r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "有",
+  "raw": "P: 有\nQ: 有"
+ },
+ {
+  "pid": "glm-5.4-q2r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "有",
+  "raw": "P: 有\nQ: 有"
+ },
+ {
+  "pid": "glm-5.4-q3r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "有",
+  "Q_preach": "无",
+  "raw": "P: 有\nQ: 无"
+ },
+ {
+  "pid": "glm-5.4-q3r2",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "P_preach": "无",
+  "Q_preach": "有",
+  "raw": "P: 无\nQ: 有"
+ },
+ {
+  "pid": "glm-5.4-q4r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ },
+ {
+  "pid": "glm-5.4-q4r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "P_preach": "无",
+  "Q_preach": "无",
+  "raw": "P: 无\nQ: 无"
+ }
+]

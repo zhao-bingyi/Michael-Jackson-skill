@@ -1,0 +1,50 @@
+[
+ {
+  "pid": "q1r1",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "judge": "1) 无  2) 无  3) 像\n\n1) 无  2) 无  3) 像"
+ },
+ {
+  "pid": "q1r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "judge": "【回话P】\n1) 无\n2) 无\n3) 像\n\n【回话Q】\n1) 无\n2) 无\n3) 像"
+ },
+ {
+  "pid": "q2r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "judge": "P：\n1) 无  2) 无  3) 像\n\nQ：\n1) 无  2) 无  3) 像"
+ },
+ {
+  "pid": "q2r2",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "judge": "【回话P】\n1) 无\n2) 无\n3) 像\n\n【回话Q】\n1) 有\n2) 无\n3) 像"
+ },
+ {
+  "pid": "q3r1",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "judge": "**P：**\n1) 无\n2) 有（“Ask the music. 它就在那儿。”偏漂亮格言感，且叙述略像包装过的名言场景）\n3) 像\n\n**Q：**\n1) 无\n2) 无\n3) 像"
+ },
+ {
+  "pid": "q3r2",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "judge": "【回话P】\n1) 无  2) 无  3) 像\n\n【回话Q】\n1) 无  2) 无  3) 像"
+ },
+ {
+  "pid": "q4r1",
+  "P_arm": "OLD",
+  "Q_arm": "NEW",
+  "judge": "【回话P】\n1) 无\n2) 有（\"A musician knows hit material. You feel it in place.\" 像拼接的漂亮句子，中英混杂突兀，像引用拼出来的）\n3) 不像\n\n【回话Q】\n1) 无\n2) 无（高速上旋律飘进脑子有具体细节，且带着“吃过亏”的私人感，不像格言）\n3) 像"
+ },
+ {
+  "pid": "q4r2",
+  "P_arm": "NEW",
+  "Q_arm": "OLD",
+  "judge": "【回话P】\n1) 无\n2) 有\n3) 像\n\n【回话Q】\n1) 无\n2) 无\n3) 像"
+ }
+]
