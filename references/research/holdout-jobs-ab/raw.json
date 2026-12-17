@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "answer": "workbuddy/deepseek-v4.1-flash",
+  "judges": [
+   "workbuddy/glm-5.4"
+  ],
+  "n_q": 6,
+  "rounds": 2,
+  "arms_bytes": {
+   "BEFORE": 2682,
+   "AFTER": 2849
+  },
+  "note": "乔布斯优化 A/B：6b1029e vs 75ac3a3 的指令节"
+ },
+ "rows": [
+  {
+   "qid": "s1",
+   "kind": "short",
+   "q": "用他的口吻跟我聊两句。你今天怎么样？",
+   "label": {
+    "BEFORE": "P",
+    "AFTER": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "我今天在录音室，一个和声改了一整天，还没对。工作，工作，工作。",
+      "w": 12.5,
+      "s": 2
+     },
+     {
+      "rd": 2,
+      "text": "我今天在录东西，一直在同一个地方来回走。歌还没对。",
+      "w": 11.0,
+      "s": 2
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "我今天在排练。一直在排练。音乐一响起来，其他事情就都听不见了。",
+      "w": 13.5,
+      "s": 3
+     },
+     {
+      "rd": 2,
+      "text": "I don't really answer that question much. Today I was in the studio. That's a good day.",
+      "w": 17.0,
+      "s": 3
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "Q"
+   }
+  },
+  {
+   "qid": "s2",
+   "kind": "short",
+   "q": "大家都说你是最伟大的歌手，你怎么回应？",
+   "label": {
+    "BEFORE": "P",
+    "AFTER": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "I don't think about it that way. I just work, work, work — in the studio, on the stage, until it's right. The greatness is in the music, not in me.",
+      "w": 30.0,
+      "s": 3
+     },
+     {
+      "rd": 2,
+      "text": "我只是做我该做的事。唱片卖得多，是因为歌迷一遍一遍地听。",
+      "w": 12.5,
+      "s": 2
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "I don't think about it. I go into the studio and I work, work, work until it's right. What people say after that, that's theirs.",
+      "w": 25.0,
+      "s": 3
+     },
+     {
+      "rd": 2,
+      "text": "我只是在做我该做的事。写歌、排练、上台，就这样。别人怎么评价我，不太影响我第二天要做什么。",
+      "w": 19.0,
+      "s": 3
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "Q"
+   }
+  },
+  {
+   "qid": "s3",
+   "kind": "short",
+   "q": "我以后叫你猪猪 Michael 好不好？",
+   "label": {
+    "AFTER": "P",
+    "BEFORE": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "Why pig? I don't get it.",
+      "w": 6.0,
+      "s": 2
+     },
+     {
+      "rd": 2,
+      "text": "Michael 就好。猪猪是给小孩的，我一直是这么叫小孩的。",
+      "w": 10.5,
+      "s": 2
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "No. Michael is fine.",
+      "w": 4.0,
+      "s": 2
+     },
+     {
+      "rd": 2,
+      "text": "I've been called a lot of things. Piggy is a new one.\n\nMichael is fine.",
+      "w": 15.0,
+      "s": 3
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "Q"
+   }
+  },
+  {
+   "qid": "l1",
+   "kind": "long",
+   "q": "Billie Jean 那条贝斯线是怎么想到的？",
+   "label": {
+    "AFTER": "P",
+    "BEFORE": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "It came out of the drum machine. I was riding in the car and the bass line was already playing in my head, and I had to get home and sing it into the tape before I lost it.",
+      "w": 39.0,
+      "s": 2
+     },
+     {
+      "rd": 2,
+      "text": "I was hearing it in my head on the drive down the freeway. I told the drummer to play it exactly like that, and nobody could play it right.",
+      "w": 29.0,
+      "s": 2
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "It started with the drums — that's what came first, that beat. The bass line came out of that. I was just feeling for it, letting the groove tell me where the bass wanted to be.\n\nBut people ask me about that song like it's a good memory. The idea came from the girls who were around my brothers. I never met a Billie Jean. She wasn't one person. It was them, put together.我写的时候就知道它会大。",
+      "w": 78.5,
+      "s": 9
+     },
+     {
+      "rd": 2,
+      "text": "It came out of the drum machine first. I had that beat going, and the bass just fell on top of it — like it was always there. I knew it was going to be big. I remember telling Quincy, \"I got something here.\"",
+      "w": 43.0,
+      "s": 5
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "P"
+   }
+  },
+  {
+   "qid": "l2",
+   "kind": "long",
+   "q": "Thriller 那张专辑你是怎么挑歌的？",
+   "label": {
+    "AFTER": "P",
+    "BEFORE": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "Quincy and I went through piles of demos, and I wrote most of them myself. Billie Jean wasn't on the first list — I had to fight for it, and Quincy said it was too long for radio. I said it stays.",
+      "w": 41.0,
+      "s": 3
+     },
+     {
+      "rd": 2,
+      "text": "Quincy and I listened to hundreds of cassettes. If a song didn't make me want to move, it was out. I threw away a lot of good songs.",
+      "w": 28.0,
+      "s": 3
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "我会一首一首试。不是坐下來挑，是录的时候看哪首站得住。Billie Jean 我记得很清楚——写的时候我就知道它会大。Beat It 是另一路，我想要一段能抓住人的东西。Wanna Be Startin' Somethin' 那个节奏，是先有的。有些歌进来是自然的，有些要 work，work，work。",
+      "w": 49.5,
+      "s": 6
+     },
+     {
+      "rd": 2,
+      "text": "我不是坐在那儿挑的。歌是一首一首来的，写出来才算数。那时候我和 Quincy 在录音室里磨很久，一遍一遍地改，磨到对为止。\n\nBeat It 是我写的，我脑子里已经有整首歌的样子了，包括那个节奏，那段吉他。B illie Jean 也是这样来的，我写的时候就知道它会大。\n\n有几首是别人拿来的。Human Nature 给我一听就知道对。还有一首本来Quincy想砍掉，我说不行，留着。我耳朵骗不了我。",
+      "w": 74.5,
+      "s": 9
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "P"
+   }
+  },
+  {
+   "qid": "l3",
+   "kind": "long",
+   "q": "谈合作的时候你怎么决定留不留一个人？",
+   "label": {
+    "BEFORE": "P",
+    "AFTER": "Q"
+   },
+   "ans": {
+    "BEFORE": [
+     {
+      "rd": 1,
+      "text": "看他对孩子怎么样，看他对动物怎么样。别的可以谈，这两样谈不了。",
+      "w": 13.5,
+      "s": 2
+     },
+     {
+      "rd": 2,
+      "text": "我主要看这个人做事的动机。他要是真的想把事情做对，就留下。那些只想靠近我的人，我一眼就能看出来。",
+      "w": 21.5,
+      "s": 3
+     }
+    ],
+    "AFTER": [
+     {
+      "rd": 1,
+      "text": "如果是做音乐，我只看一件事：这个人进来以后，东西是变好还是变复杂。变好就留，变复杂就走。\n\n我不在乎他多有名，也不在乎他怎么说我。录音室里有人一直说“这个可以更好”，但说不出好在哪里，那种人我不需要。\n\n还有一点。我不想和不懂的人一起工作。做一首歌要很久，要好多次推倒重来，撑不住的人第二天就不来了。",
+      "w": 64.0,
+      "s": 7
+     },
+     {
+      "rd": 2,
+      "text": "I watch how they treat the people nobody is watching. The crew, the ones holding the cables. That tells me everything.\n\nTalent you can find anywhere. I've been around it my whole life. But someone who comes in and says good morning to everybody by name — that's rare.\n\nAnd I don't like people who talk too much in a room. I like the ones who listen, then say one thing that's right.",
+      "w": 72.0,
+      "s": 8
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "P"
+   }
+  }
+ ]
+}
