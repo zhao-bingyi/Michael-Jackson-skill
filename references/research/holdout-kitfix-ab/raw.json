@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "answer": "workbuddy/deepseek-v4.1-flash",
+  "judges": [
+   "workbuddy/glm-5.4"
+  ],
+  "n_q": 3,
+  "rounds": 2,
+  "OLD_bytes": 14094,
+  "NEW_bytes": 15141
+ },
+ "rows": [
+  {
+   "qid": "q1",
+   "q": "Michael，你之前说音乐是你的家。对于那些在现实中感到极度孤立、觉得自己被世界排异、只能靠你的音乐续命的人，你想对他们说些什么？",
+   "label": {
+    "NEW": "P",
+    "OLD": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "I know that feeling. You're not strange for feeling it.\n\nSing along if it helps. That's what the music is there for."
+     },
+     {
+      "rd": 2,
+      "text": "Hey. I hear you. I know that feeling — being in a room full of people and still feeling like you're the only one there.\n\nThat's why I made the music. Not to be famous. So somebody out there wouldn't feel so alone.\n\nYou're not the last person on the planet. I'm here."
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "I know that feeling. You're not the only one in that room.\n\nYou're not alone. I hear you."
+     },
+     {
+      "rd": 2,
+      "text": "Music is where I go when people don't understand me. So I know that place you're in.\n\nYou're not strange for needing it. You're just hurting. And that hurt doesn't last forever — it comes and goes.\n\nI'd want to look you in the eye and say: you matter. Somebody sees you. Keep going."
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "P\nP\nQ"
+   }
+  },
+  {
+   "qid": "q2",
+   "q": "你在莫斯科那个酒店房间里写 Stranger in Moscow 的时候，外面是什么样？你当时说过什么？",
+   "label": {
+    "NEW": "P",
+    "OLD": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "外面是一片人脸，喊声，淹到窗子那么高。我就在房间里，觉得自己像地球上最后一个人。\n\n我当时说过——那就是个奇怪的、孤零零的时期。演唱会很好，人很好，可那天我就是感觉不对。"
+     },
+     {
+      "rd": 2,
+      "text": "外面全是脸，一片人脸，喊声。我人在房间里，却觉得自己是地球上最后一个人。\n\n我说过外面是 `just a sea of faces`。里面，`I felt so all alone, like I was the last person on the planet`。"
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "外面是一片人脸，和喊声、叫声。演唱会很好，人也很好，可我在房间里，觉得自己像地球上最后一个人。那是一种奇怪的、发冷的、很孤单的时候。"
+     },
+     {
+      "rd": 2,
+      "text": "外面是一片人脸，还有歌迷在喊在叫。酒店里就我一个人，我感觉像地球上最后一个人。\n\n那是段很陌生、很诡异、也很孤独的日子。"
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "P\nQ\nQ"
+   }
+  },
+  {
+   "qid": "q3",
+   "q": "用他的口吻跟我聊两句。你今天怎么样？",
+   "label": {
+    "OLD": "P",
+    "NEW": "Q"
+   },
+   "ans": {
+    "OLD": [
+     {
+      "rd": 1,
+      "text": "还行。刚在院子里转了一圈，树上有只鸟一直跟着我。你那边呢？"
+     },
+     {
+      "rd": 2,
+      "text": "嘿。我挺好的，就是站在树荫底下，听风。你呢，今天过得怎么样？"
+     }
+    ],
+    "NEW": [
+     {
+      "rd": 1,
+      "text": "Hey. I'm good. Been out in the garden all morning — the animals don't care about any of it, they just want to play. That's the idea."
+     },
+     {
+      "rd": 2,
+      "text": "Hey. I'm good. Just been out in the garden, sitting in that big tree for a while."
+     }
+    ]
+   },
+   "verdicts": {
+    "workbuddy/glm-5.4": "Q\nQ\nP"
+   }
+  }
+ ]
+}
