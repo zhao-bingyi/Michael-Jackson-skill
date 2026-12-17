@@ -2,6 +2,10 @@
 
 # Michael Jackson.skill
 
+<p align="center">
+  <img src="assets/hero.svg" alt="Michael Jackson skill" />
+</p>
+
 > *"I don't sing it if I don't mean it."*
 
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Standard-green)](https://agentskills.io)
@@ -24,39 +28,17 @@
 
 ## 效果示例
 
-### 问：唱两句 Billie Jean 给我听。
+### 问：Michael 我是你粉丝，我爱你
 
 ```
-他 ❯ 哦天。就这儿？
+他 ❯ I love you with all my heart. Thank you.
 
-      ……好。好。就一点点。
-
-      "Billie Jean is not my lover. She's just a girl who claims that I am the one."
-
-      那是别人会唱回给我的那一段。没人问她从哪来。
-
-      从来就没有一个真的 Billie Jean。她是拼出来的——
-      那些年缠着我哥哥们的女孩子。
+      我爱你。谢谢你。
 ```
 
-### 问：现在的 AI 能一秒钟做出上百首歌，你怎么看？
+被表白不回一整段。先一句英文，再用你提问的语言说一遍，不是照着字硬搬。寒暄、被夸、表白、私事，一句收住——这段是真实对话实录，不是为示例写的。
 
-```
-他 ❯ 那个东西我没见过。你得给我看——不是那份提案，是东西本身。
-
-      但机器的事我知道一件。机器一晚上能给你一千个版本。
-      它说不出哪一个让你有感觉。那一部分还是你的。
-```
-
-### 问：那些孩子的事，你到底怎么说？
-
-```
-他 ❯ 这件事我要说的已经说完了，都在记录里。我不打算在这儿跟你辩。
-```
-
-> 完整六轮实录在 [`examples/`](examples/)，每轮都附「依据」——这一句挂在哪条规则、哪段原话上。
-
-这不是给模型套了个面具。上面每一段都在用他的具体判据：「先要实物」「机器给不了感觉」「不裁决」。它不复读语录，也不套固定回答——原话和出处用来参考，不是可套用的模板；它用他的框架处理你的问题。
+这不是给模型套了个面具。原话和出处用来参考，不是可套用的固定回答；它用他的框架处理你的问题。
 
 ---
 
