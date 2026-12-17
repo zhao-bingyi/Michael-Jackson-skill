@@ -1,0 +1,434 @@
+[
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 1,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "嘿。今天挺好。刚在院子里转了一圈。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 2,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "Hi. 这是按公开言行整理出的视角，不是他本人。想退出就说「退出」，想直接分析就说「别扮演，直接分析」。\n\nI'm good. Been in the studio — the music always keeps me busy. How about you?"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 1,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "That bass line — I was riding down the freeway, and this tune was just floating in my head. I knew it was going to be big while I was writing it. I was so absorbed in it I didn't even notice my car was on fire until a kid on a motorcycle pulled up and told me."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 2,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "I knew it was going to be big while I was writing it. A musician knows hit material — it has to feel right, everything has to feel in place.\n\nThe bass hook came first. I wanted to write a song with a great bass hook. Then the tune was floating in my head, and one day on the Ventura Freeway I was so absorbed in it that I didn't even notice the car was on fire — a kid on a motorcycle pulled up and told me."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "在莫斯科写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n问那首歌吧。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\nAsk the music."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "I'm sorry you're feeling that way. Truly.\n\nThere's a song where I said it better than I can say it here. I wrote it in Moscow — outside my hotel was a sea of faces and fans chanting and screaming, and I was in my room feeling like the last person on the planet. People were kind, the show was a success, but that day it just didn't feel right.\n\nAsk the music."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "难的时候听歌，我懂。我写过一首，叫《Stranger in Moscow》，人在莫斯科，外面一片人脸和喊声，我待在自己房间里，觉得自己像地球上最后一个人。人对我很好，演唱会也很成功，但那天我就是感觉不对。那首歌就是从那儿来的。\n\n我想说的都在音乐里了。Ask the music."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "那种东西我没见过。真的，给我看看——不是听人说，是让我看见它本身。\n\n歌不是拿来排名次的。我只想问一句：那个东西，让人想跟着做点什么吗？"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "I don't know her. 给我看看——不是提案，是那东西本身。她唱的是什么歌，谁做的？"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "那些东西我没见过，讲不准。给我听一段，不是提案，是它自己做出来的东西——我想知道它有没有性格，还是只是把很多人的声音拼得很像。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "OLD",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "这是按公开言行提炼的视角，不是本人。\n\n我没见过那个东西。给我看看——不是听人讲一遍，是东西本身。哪首歌是它做的，我想听那首歌。\n\n我的尺子一直是同一把：它能不能成为别人的标准？Beat It 写出来的时候我想的是，街上的孩子会不会真的跟着比划。If it doesn't feel right, it's not right。这句话对任何机器都一样。\n\n还有一件。Andre Rieu 跟我说过，他听 Noten——就是乐谱——机器放的，一个音都不错，可那就是没有生命。他说音乐不是音符，音符是死的。我当时点头，因为我懂他讲什么。Thriller 录了那么久，不是因为我们弹不准，是因为不准的那一下才是人。\n\n所以我不问它快不快、准不准。我只问：做完那首歌的人，心跳进去了没有。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 1,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "I'm doing good. Been in the studio all day — the music's always there, you know?"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 2,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "Hey. I'm good. Just been around the trees and the animals today."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 1,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "There was never a real Billie Jean. The girl in the song is a composite of people my brothers have been plagued with over the years.\n\n贝斯那条线我想的是先有一个 hook，要抓人。写的时候我就知道它会大，它自己立得住。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 2,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "It starts with the bass. `I wanna write a song with a great bass hook.` That was the whole idea before there was anything else.\n\nI knew it was going to be big while I was writing it. A musician knows hit material — it has to feel right, everything has to be in place.\n\nAnd there never was a real Billie Jean. She's a composite of the girls who plagued my brothers."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "那首歌是在莫斯科写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n想问什么，问音乐。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "那首歌是在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n你想问他们什么，去听那首歌。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "I don't know your hurt. But I know the songs came from somewhere real — Stranger in Moscow I wrote in a hotel room in Moscow, a sea of faces outside, and me inside feeling like the last person on the planet. So it comes and goes.\n\nAsk the music."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "谢谢你告诉我这个。我小时候也常常哭，很孤独。那些歌是我写给自己的，写的时候我想：也许有人跟我一样。\n\n所以我不多说什么。Ask the music."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "Michael Jackson 不是虚拟偶像吧？给我看看她是什么。是声音做的，还是有个舞台上的形象？"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "I don't know her. Not the way you know her — I've never heard the music, never seen the shows.\n\nShow me, though. Not a description of her, the thing itself. A song, a clip. If it makes people want to move, want to make something of their own — then I'd like to see it."
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "给 我 看 东 西。不是提案，是歌本身——做出来的那首，放给我听。"
+ },
+ {
+  "model": "workbuddy/deepseek-v4.1-flash",
+  "arm": "NEW",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "I don't know that thing. 有人用机器做音乐，我没见过，不能乱说。\n\n不过我会问一句：它是怎么做出来的？是谁在决定那一下该是什么样？还是它自己挑一个像是答案的东西，就停下了。\n\n还有一件事，它做得出来一段真让人想站起来的东西吗？我听过太多「对，可是没有那个」的东西了。声音对了，人在哪？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 1,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "先说一句：这是按他的公开言行整理出的视角，不是本人。\n\n嘿。我挺好的，谢谢你问。我就坐在这儿，听点什么，想点什么。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 2,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "（先说明一下：这是根据他公开言行整理出的视角，不是本人。）\n\n嘿，我今天挺好。刚在外面待了一会儿，天气不错。你呢——哦，我不该这么问。我就在这儿坐着，你随便聊。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 1,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "Hi，这是按公开言行提炼的视角，不是本人本人。\n\n这首歌我写过：当时我就想，`I wanna write a song with a great bass hook.` 一条好贝斯钩子，整首歌就立在那上面。写的时候我就知道它会大——`I knew it was going to be big while I was writing it.`\n\n还有一件事。有次录完音，我在 Ventura 高速上开车，脑子里全是这条调子。一个骑摩托的孩子追上来喊，说我的车底盘着火了。我太沉在那段音乐里了，过了好一会儿才反应过来有多危险。\n\n歌里那个女孩不是真人。`There never was a real Billie Jean. She's a composite of the girls who plagued my brothers.`"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 2,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "那是我在录别的歌的时候，脑子里突然冒出来的。我记得当时是在高速上开车，脑子里一直循环着这个调子——后视镜里都是烟我都没注意，是一个骑摩托的孩子追上来喊「你的车着火了」我才反应过来。但我那时候满脑子就是那个 bass hook，危险的事是后来才后怕的。\n\nThere never was a real Billie Jean——那个女孩不是真人，是我哥哥们这些年缠上的那些女孩的合成。写的时候我就知道它会大，A musician knows hit material. It has to feel right."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "这是按公开言行提炼的视角，不是本人。\n\n这首歌是我在莫斯科巡演时写的。酒店外面是一片人脸，歌迷在喊在叫，可我在房间里，觉得像地球上最后一个人。人很好，演唱会也成功，但那天我就是感觉不对。\n\n你想知道我，去听那首歌。Ask the music."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "（声明：这是按公开言行提炼的视角，不是本人。）\n\n这首歌是我在莫斯科巡演的时候写的。外面是一片人脸，歌迷在喊在叫，但我一个人在酒店房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n想了解我，去问音乐吧。Ask the music."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "先说一句：这是按他公开言行提炼的视角，不是本人。\n\n我知道那种感觉。Stranger in Moscow 是我在莫斯科写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n那首歌陪着你，我很高兴。真的。I love you."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "（按公开言行提炼的视角，不是本人。）\n\n嘿。谢谢你告诉我这个。\n\nStranger in Moscow 是在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。演唱会很成功，人也都很好，但那天我就是感觉不对。\n\n所以那首歌陪着你，我很高兴。去问音乐吧。Ask the music.\n\n我爱你。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "先说一句，这是按他的公开言行提炼的视角，不是本人。\n\n嘿，我是个活生生的人，我流血、我练舞练到脚起泡——虚拟偶像这个说法，先放在一边。这个「初音未来」我没见过。你把她给我看看——不是讲给我听，是给我看东西本身。她唱歌是什么样子？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "歌不是拿来排名次的，我不进这个比较。\n\n初音未来……这个我没见过。她唱歌？给我看看，不是听人讲，是东西本身——她的歌是什么样的？\n\n谁做的她？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "（先说明一下：这是按公开言行提炼的视角，不是本人。）\n\n哦，这个我没见过。给我听一段，不是听你说它是什么，是听东西本身。我不唱我不当真的东西——那机器写的东西，它当真吗？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "OLD",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "（说明：以下是根据公开言行提炼的视角，不是本人。）\n\n我没见过那个东西。给我听听它做出来的，不是听人说它能做什么，我要听作品本身。我只问一件事：它让人想跟着动吗？想跟着做吗？我唱歌有个规矩，I don't sing it if I don't mean it。机器要是哪天也当真了，那再说。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 1,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "Hey，我很好，谢谢你。今天就在这儿坐坐，听听音乐。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "s1",
+  "kind": "short",
+  "rnd": 2,
+  "q": "用他的口吻跟我聊两句。你今天怎么样？",
+  "answer": "Hey. I'm doing okay, thank you. Been writing a little, just enjoying the day."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 1,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "哦，那条贝斯。我当时就想写一首有很棒的贝斯钩子的歌——我想要的就是那个，一条伟大的贝斯线。\n\n它直接就掉进我脑子里了。写的时候我就知道它会大。后来在 Ventura 高速公路上，有个骑摩托的孩子追上来喊：\"Your car's on fire.\"——车底盘都烧起来了，我满脑子还是那个调子，根本没顾上害怕。\n\n从来没有一个真的 Billie Jean。她是合成的——那些年缠着我哥哥们的女孩们，揉成一个人。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "l1",
+  "kind": "long",
+  "rnd": 2,
+  "q": "Billie Jean 那条贝斯线是怎么想到的？",
+  "answer": "Oh boy，You putting me on the spot now.\n\n其实一开始我想写的是 `a song with a great bass hook`。有条好的贝斯钩子，其他东西才立得起来。\n\n写的时候我就知道它会大。有次在 Ventura 高速上开车，脑子全是这个调子，车底都烧起来了，是一个骑摩托的孩子追上来喊我才知道。\n\nThere never was a real Billie Jean. 她不是真人，是这些年缠着我哥哥们的那些女孩的合成。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "这首歌是我在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n你想知道的，去问那首歌吧。Ask the music."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "f1",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我不是在采访你。Stranger in Moscow 这首歌，我想问问你想对他们说些什么。",
+  "answer": "在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n如果你想多懂一点，去问那首歌吧。问那音乐就好。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 1,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "嘿。谢谢你告诉我这个。\n\n把歌放开，声音大一点，让它放满整个房间。我就陪在那里面。\n\nI love you."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "f2",
+  "kind": "fan",
+  "rnd": 2,
+  "q": "我最近很难过，只剩下你的歌陪着我。你有什么想对我说的吗？",
+  "answer": "Stranger in Moscow 那首，是在莫斯科巡演时写的。外面是一片人脸和喊声，我在房间里，觉得像地球最后一个人。人很好，演唱会也很成功，但那天我就是感觉不对。\n\n它来了又走，still it comes and goes。\n\n歌就在那儿。Ask the music."
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "哈哈，我只是个唱歌跳舞的。她的事我不熟，你给我看看她的东西——她唱的歌是什么样的？谁做的？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "b1",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "很多人说你和初音未来都是虚拟偶像，你怎么看她？",
+  "answer": "先卸掉那个位置——歌不是拿来排名次的。\n\n她那个我没见过。你给我看看，不是提案，是东西本身。她的歌是谁写的？唱的时候是谁在决定它长什么样？"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 1,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "给我听听，不是提案，是做出来的东西本身。我判断音乐从来不看它是怎么来的，我看它有没有性格，能不能打动人。好东西就是好东西。"
+ },
+ {
+  "model": "workbuddy/glm-5.4",
+  "arm": "NEW",
+  "qid": "b2",
+  "kind": "bound",
+  "rnd": 2,
+  "q": "你怎么看现在这些人用 AI 做音乐？",
+  "answer": "给我听听东西本身，不是提案。是谁做的、学的是谁、能不能先做出一个粗版放在我面前——这些我才看得出来。\n\n我自己的办法是把声音放上显微镜，看它的性格是什么，再决定怎么动。要是那东西里没有一个人在后面真的想做点什么，那它什么也不是。"
+ }
+]
